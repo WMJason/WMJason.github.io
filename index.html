@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mingjian Wu, Ph.D. | Transportation Decision Intelligence</title>
+  <meta name="description" content="Mingjian Wu, Ph.D. — Postdoctoral Researcher at McGill University working on transportation decision intelligence, traffic safety, causal inference, spatiotemporal analytics, and winter transportation resilience.">
+  <meta property="og:title" content="Mingjian Wu, Ph.D.">
+  <meta property="og:description" content="Transportation Decision Intelligence: from understanding transportation systems to improving them.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#top">Mingjian Wu</a>
+    <button class="nav-toggle" aria-label="Menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">&#9776;</button>
+    <ul class="nav-links" onclick="this.classList.remove('open')">
+      <li><a href="#research">Research</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#teaching">Teaching</a></li>
+      <li><a href="#talks">Talks</a></li>
+      <li><a href="#awards">Awards</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <header class="hero">
+    <!-- To use a photo: add assets/photo.jpg and replace this div with
+         <img class="portrait" src="assets/photo.jpg" alt="Mingjian Wu"> -->
+    <div class="portrait" aria-hidden="true">MW</div>
+
+    <div>
+      <h1>Mingjian Wu, Ph.D.</h1>
+      <p class="tagline">Decision Intelligence · Safety &amp; Resilience · Causal Inference · Spatiotemporal Analytics</p>
+      <div class="affil">
+        <div><strong>Postdoctoral Researcher</strong>, Department of Civil Engineering, McGill University · Montréal, QC</div>
+        <div><strong>Research Associate</strong> (part-time), Dept. of Civil &amp; Environmental Engineering, University of Alberta · Edmonton, AB</div>
+      </div>
+      <p class="lede">
+        From understanding transportation systems to determining how best to improve them. My research in
+        <strong>Transportation Decision Intelligence</strong> connects what we can observe and predict, what we can
+        establish through causal evidence, and what we should do under uncertainty — with applications in traffic
+        safety and winter transportation resilience.
+      </p>
+      <div class="links">
+        <a class="btn primary" href="assets/Mingjian_Wu_CV.pdf" target="_blank" rel="noopener">CV (PDF)</a>
+        <a class="btn" href="mailto:mingjian.wu@mcgill.ca">mingjian.wu@mcgill.ca</a>
+        <!-- TODO: paste your profile URLs and uncomment
+        <a class="btn" href="GOOGLE_SCHOLAR_URL" target="_blank" rel="noopener">Google Scholar</a>
+        <a class="btn" href="https://orcid.org/YOUR-ORCID-ID" target="_blank" rel="noopener">ORCID</a>
+        <a class="btn" href="LINKEDIN_URL" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/WMJason" target="_blank" rel="noopener">GitHub</a>
+        -->
+      </div>
+    </div>
+  </header>
+
+  <div class="metrics">
+    <div class="metric"><b>19+</b><span>Peer-reviewed journal papers</span></div>
+    <div class="metric"><b>25+</b><span>Conference papers &amp; presentations</span></div>
+    <div class="metric"><b>10</b><span>Sponsored research projects</span></div>
+    <div class="metric"><b>17+</b><span>Academic &amp; professional awards</span></div>
+  </div>
+
+  <!-- ================= RESEARCH ================= -->
+  <section id="research">
+    <h2><span class="num">01</span>Research</h2>
+    <p class="vision">
+      Transportation networks are interconnected, dynamic, and only partially observable. I integrate
+      spatiotemporal modeling, causal inference, and optimization to guide decisions about what interventions
+      to implement, where, and when.
+    </p>
+
+    <div class="pillars">
+      <div class="pillar">
+        <div class="tag">Understand</div>
+        <h3>Transportation Systems under Incomplete Information</h3>
+        <p class="q">How can we reliably characterize conditions when observations are sparse, heterogeneous, and evolving?</p>
+        <p>Interpretable spatiotemporal and network models that fuse fixed sensors, mobile measurements, and imagery while quantifying uncertainty — plus decision-oriented sensor placement and value-of-information analysis.</p>
+      </div>
+      <div class="pillar">
+        <div class="tag">Establish</div>
+        <h3>Credible Causal Evidence of Network Interventions</h3>
+        <p class="q">What can we credibly establish when treatments are selectively deployed and effects spill across networks?</p>
+        <p>Spatial causal inference for direct, spillover, and interaction effects under staggered and recurrent interventions, with sensitivity analysis and partial identification.</p>
+      </div>
+      <div class="pillar">
+        <div class="tag">Act</div>
+        <h3>Strategic and Adaptive Decisions</h3>
+        <p class="q">Given what we know and what remains uncertain, where, when, and how should agencies intervene?</p>
+        <p>Robust optimization and adaptive policies that turn causal evidence and baseline risk into resource allocation under budgets, spillovers, and competing objectives.</p>
+      </div>
+    </div>
+
+    <ul class="interests">
+      <li>Decision-making under uncertainty</li>
+      <li>Causal inference for networked systems</li>
+      <li>Spatiotemporal analytics &amp; AI</li>
+      <li>Traffic safety countermeasures</li>
+      <li>Winter transportation resilience</li>
+      <li>Geostatistics</li>
+      <li>Explainable AI</li>
+    </ul>
+  </section>
+
+  <!-- ================= PUBLICATIONS ================= -->
+  <section id="publications">
+    <h2><span class="num">02</span>Publications</h2>
+
+    <h3>Manuscripts Under Review</h3>
+    <ol class="pubs">
+      <li><span class="me">Wu, M.</span>, Yu, J., Lu, Y., Romero, J.-P., &amp; Miranda-Moreno, L. <span class="title">The Operational Value of Multi-Source Winter Road Condition Information: A Reproducible Simulation Framework for Sparse Monitoring.</span> <span class="venue">Transportation Research Part A: Policy and Practice</span>. <span class="badge review">Under review</span></li>
+      <li><span class="me">Wu, M.</span>, Labbe, A., Schmidt, A. M., &amp; Miranda-Moreno, L. <span class="title">Evaluating Causal Safety Effects of Networkwide Traffic Countermeasures: A Doubly Robust Framework under Staggered Adoption and Spatial Network Interference.</span> <span class="venue">Transportation Research Part C: Emerging Technologies</span>. <span class="badge review">Under review</span></li>
+      <li>Huynh, N., <span class="me">Wu, M.</span>, Schmidt, A. M., &amp; Kwon, T. <span class="title">Enhanced city-scale traffic volume estimation using multi-source data and network geostatistical boosting.</span> <span class="venue">Geo-spatial Information Science</span>. <span class="badge review">2nd-round review</span></li>
+    </ol>
+
+    <h3>Peer-Reviewed Journal Articles</h3>
+    <ol class="pubs">
+      <li><span class="me">Wu, M.</span>, Fares, A., Kwon, T. J., &amp; Miranda-Moreno, L. (2026). <span class="title">A Comprehensive Review of Winter Road Surface Conditions Monitoring and Modeling: From Sensing to Decision Support for Sustainable and Resilient Transportation Systems.</span> <span class="venue">Transportation Research Record</span>.</li>
+      <li>Fares, A., Yu, J., Zayed, T., Faris, N., Romero, J. P., <span class="me">Wu, M.</span>, Jiao, Y., &amp; Miranda-Moreno, L. (2026). <span class="title">A Data-Efficient Deep Learning Paradigm for Crack Segmentation Using Generative AI.</span> <span class="venue">Transportation Research Record</span>.</li>
+      <li>Sharma, D., <span class="me">Wu, M.</span>, Kwon, T. J., &amp; El-Basyouny, K. (2026). <span class="title">Safety impacts of road weather information systems: A state-wide cost effectiveness case study.</span> <span class="venue">Journal of Traffic and Transportation Engineering (English Edition)</span>.</li>
+      <li><span class="me">Wu, M.</span>, Labbe, A., Schmidt, A. M., &amp; Miranda-Moreno, L. (2026). <span class="title">A spatially structured empirical Bayes framework for the evaluation of network-wide safety countermeasures.</span> <span class="venue">Accident Analysis &amp; Prevention</span>, 229, 108442.</li>
+      <li>Lee, Y. W., <span class="me">Wu, M.</span>, &amp; Kwon, T. J. (2026). <span class="title">Integrating convolutional neural networks and explainable AI for enhanced winter road surface conditions classification using stationary RWIS imagery.</span> <span class="venue">Cold Regions Science and Technology</span>, 104832.</li>
+      <li><span class="me">Wu, M.</span>, &amp; Kwon, T. J. (2025). <span class="title">From opacity to clarity: employing explainable AI to interpret CNN predictions on winter road conditions.</span> <span class="venue">Journal of Transportation Engineering, Part A: Systems</span>, 151(11), 04025093.</li>
+      <li>Urbiztondo, M., <span class="me">Wu, M.</span>, &amp; Kwon, T. J. (2025). <span class="title">Advancing winter road maintenance: An AI-driven web platform for real-time road condition monitoring and spatial analysis.</span> <span class="venue">Transportation Research Interdisciplinary Perspectives</span>, 33, 101575.</li>
+      <li><span class="me">Wu, M.</span>, &amp; Kwon, T. J. (2024). <span class="title">Weather event characterization: a catalyst for improved spatial mapping and benefit quantification in winter road maintenance.</span> <span class="venue">Cold Regions Science and Technology</span>, 104208.</li>
+      <li><span class="me">Wu, M.</span>, &amp; Kwon, T. J. (2023). <span class="title">Location–allocation strategies for traffic counters—a citywide deployment.</span> <span class="venue">Canadian Journal of Civil Engineering</span>, 50(10), 865–877. <span class="badge">Editor’s Choice</span></li>
+      <li><span class="me">Wu, M.</span>, Kwon, T. J., &amp; Huynh, N. (2022). <span class="title">Winter Road Surface Condition Recognition Using Semantic Segmentation and the Generative Adversarial Network: A Case Study of Iowa, USA.</span> <span class="venue">Transportation Research Record</span>.</li>
+      <li><span class="me">Wu, M.</span>, Kwon, T. J., &amp; Fu, L. (2022). <span class="title">Spatial mapping of winter road surface conditions via hybrid geostatistical techniques.</span> <span class="venue">Journal of Cold Regions Engineering</span>, 36(4), 04022009.</li>
+      <li><span class="me">Wu, M.</span>, &amp; Kwon, T. J. (2022). <span class="title">An automatic architecture designing approach of convolutional neural networks for road surface conditions image recognition: Tradeoff between accuracy and efficiency.</span> <span class="venue">Journal of Sensors</span>, 2022(1), 3325282.</li>
+      <li><span class="me">Wu, M.</span>, El-Basyouny, K., &amp; Kwon, T. J. (2022). <span class="title">A Hybrid Geostatistical Method for Estimating Citywide Traffic Volumes – A Case Study of Edmonton, Canada.</span> <span class="venue">Journal of Geographical Research</span>, 5(02).</li>
+      <li>Xu, S., <span class="me">Wu, M.</span>, Kwon, T. J., &amp; Perchanok, M. (2022). <span class="title">Optimization Models for Snowplow Routes and Depot Locations: A Real-World Implementation.</span> <span class="venue">Transportation Research Record</span>.</li>
+      <li><span class="me">Wu, M.</span>, El-Basyouny, K., &amp; Kwon, T. J. (2021). <span class="title">Lessons learned from the large-scale application of Driver Feedback Signs in an urban city.</span> <span class="venue">Journal of Transportation Safety &amp; Security</span>, 13(12), 1283–1301.</li>
+      <li><span class="me">Wu, M.</span>, Kwon, T. J., &amp; El-Basyouny, K. (2020). <span class="title">A Citywide Location-Allocation Framework for Driver Feedback Signs: Optimizing Safety and Coverage of Vulnerable Road Users.</span> <span class="venue">Sustainability</span>, 12(24), 10415.</li>
+      <li><span class="me">Wu, M.</span>, El-Basyouny, K., &amp; Kwon, T. J. (2020). <span class="title">Before-and-after empirical Bayes evaluation of citywide installation of driver feedback signs.</span> <span class="venue">Transportation Research Record</span>, 2674(4), 419–427.</li>
+      <li>Gu, L., <span class="me">Wu, M.</span>, &amp; Kwon, T. J. (2020). <span class="title">An enhanced spatial statistical method for continuous monitoring of winter road surface conditions.</span> <span class="venue">Canadian Journal of Civil Engineering</span>, 47(10), 1154–1165.</li>
+      <li>Biswas, S., <span class="me">Wu, M.</span>, Melles, S. J., &amp; Kwon, T. J. (2019). <span class="title">Use of topography, weather zones, and semivariogram parameters to optimize road weather information system station density across large spatial scales.</span> <span class="venue">Transportation Research Record</span>, 2673(12), 301–311.</li>
+    </ol>
+
+    <h3>Book Chapter</h3>
+    <ol class="pubs">
+      <li><span class="me">Wu, M.</span>, Kwon, T. J., Fu, L., &amp; Wong, A. H. (2022). <span class="title">Advances in sustainable winter road maintenance and management for future smart cities.</span> In <span class="venue">The Rise of Smart Cities</span> (pp. 625–659). Butterworth-Heinemann.</li>
+    </ol>
+
+    <details>
+      <summary>Technical reports (3)</summary>
+      <ol class="pubs">
+        <li><span class="me">Wu, M.</span>, Kwon, T. J., Urbiztondo, M., &amp; Lee, Y. (2024). <span class="title">Automated Winter Road Surface Condition Monitoring and Estimation using RWIS and Fleet Dash Cameras.</span> Final report to the Aurora Program (FHWA Transportation Pooled Fund), with Iowa DOT.</li>
+        <li><span class="me">Wu, M.</span>, Kwon, T. J., &amp; Fu, L. (2021). <span class="title">Optimal RWIS Sensor Density and Location – Phase III: Continuous Mapping of Winter Road Surface Conditions via Big Data and Deep Learning.</span> Final report to the Aurora Program (FHWA Transportation Pooled Fund), with Iowa DOT.</li>
+        <li><span class="me">Wu, M.</span>, El-Basyouny, K., &amp; Kwon, T. J. (2020). <span class="title">A Safety Assessment of Driver Feedback Signs and Development of Future Expansion Program.</span> Final report to the City of Edmonton, Traffic Safety Section.</li>
+      </ol>
+    </details>
+  </section>
+
+  <!-- ================= PROJECTS ================= -->
+  <section id="projects">
+    <h2><span class="num">03</span>Sponsored Research &amp; Innovation</h2>
+    <ul class="timeline">
+      <li><div class="when">Apr 2025 – Present</div><div class="what"><b>Emerging Technologies and Road Safety: Innovations, Challenges, and Opportunities</b><span>Société de l’assurance automobile du Québec (SAAQ) · Postdoctoral Researcher</span></div></li>
+      <li><div class="when">Jan 2025 – Present</div><div class="what"><b>Improving Accuracy of AAWDT and AADT Volume Estimations</b><span>City of Edmonton · Postdoctoral Researcher</span></div></li>
+      <li><div class="when">Aug 2025 – Dec 2025</div><div class="what"><b>Enhancing RWIS Capabilities via Advanced Spatial and Temporal Analytics</b><span>Maine Department of Transportation · Postdoctoral Researcher</span></div></li>
+      <li><div class="when">Oct 2021 – Aug 2024</div><div class="what"><b>Automated Winter Road Surface Condition Monitoring via RWIS and Fleet Dashcams</b><span>Aurora Program (FHWA Transportation Pooled Fund) · Lead Graduate Researcher</span></div></li>
+      <li><div class="when">Dec 2019 – May 2021</div><div class="what"><b>Continuous Mapping of Winter Road Surface Conditions via Big Data and Deep Learning</b><span>Aurora Program (FHWA Transportation Pooled Fund) · Lead Graduate Researcher</span></div></li>
+      <li><div class="when">Jul 2020 – Oct 2020</div><div class="what"><b>Continuous Computer-Aided Optimization of Snow Plowing Routes and Depot Locations</b><span>CIMA+ · Graduate Researcher</span></div></li>
+      <li><div class="when">Feb 2019 – Dec 2019</div><div class="what"><b>Safety Assessment of Driver Feedback Signs and Development of Expansion Program</b><span>City of Edmonton · Lead Graduate Researcher</span></div></li>
+      <li><div class="when">Sep 2018 – Dec 2018</div><div class="what"><b>Modeling of Winter Road Surface Conditions Using Mobile RWIS</b><span>Alberta Transportation · Graduate Researcher</span></div></li>
+      <li><div class="when">Apr 2018 – Jul 2018</div><div class="what"><b>Optimization of Road Weather Information Systems (RWIS) – Location and Density</b><span>Iowa Department of Transportation · Graduate Researcher</span></div></li>
+      <li><div class="when">Jun 2017 – Aug 2017</div><div class="what"><b>City Bus Routes Optimization</b><span>Zhenjiang Transportation Administration · Lead Undergraduate Researcher</span></div></li>
+    </ul>
+
+    <h3>Technology Translation</h3>
+    <ul class="timeline">
+      <li><div class="when">Jan 2027 – May 2027</div><div class="what"><b>Lab2Market – Mitacs Business Strategy Internship</b><span>Commercialization Lead for IntelliSafe, an AI- and GIS-driven decision-support platform for optimizing traffic safety interventions and resilient infrastructure deployment.</span></div></li>
+      <li><div class="when">Feb 2022 – Jul 2022</div><div class="what"><b>Business Development Support (BDS) Program</b><span>Technology Lead · Market discovery and commercial feasibility of an AI-enabled winter road maintenance decision-support technology (University of Alberta).</span></div></li>
+    </ul>
+  </section>
+
+  <!-- ================= TEACHING & MENTORING ================= -->
+  <section id="teaching">
+    <h2><span class="num">04</span>Teaching &amp; Mentoring</h2>
+    <div class="two-col">
+      <div>
+        <h3 style="margin-top:0">Teaching</h3>
+        <ul class="compact">
+          <li><b>CIVE 560</b> Transportation Safety and Design<small>McGill · Guest Lecturer (graduate) · Fall 2025, 2026</small></li>
+          <li><b>CIVE 612</b> Transportation Planning: Methodology and Techniques<small>U of Alberta · TA &amp; Guest Lecturer (graduate) · Fall 2024, 2025</small></li>
+          <li><b>CIVE 419</b> Highway Planning and Design<small>U of Alberta · TA &amp; Capstone Advisor · Winter 2024</small></li>
+          <li><b>CIVE 411</b> Traffic Engineering<small>U of Alberta · TA · Fall 2018, 2021, 2022</small></li>
+          <li><b>CIVE 719</b> Geographic Information Systems<small>U of Alberta · TA (graduate) · Winter 2019–2021</small></li>
+        </ul>
+      </div>
+      <div>
+        <h3 style="margin-top:0">Research Mentoring</h3>
+        <p style="margin-top:0;color:var(--ink-soft);font-size:0.92rem">Co-mentored 6+ graduate and 10+ undergraduate students with Dr. Luis Miranda-Moreno (McGill) and Dr. Tae J. Kwon (Alberta), several leading to peer-reviewed publications.</p>
+        <ul class="compact">
+          <li>Traffic safety countermeasure location optimization<small>McGill · graduate · 2026–</small></li>
+          <li>Traffic counter location optimization via geostatistics and AI<small>Alberta · graduate · 2026–</small></li>
+          <li>Impact of winter road weather on traffic behaviours<small>McGill · graduate · 2025–</small></li>
+          <li>Winter road condition recognition via vision-language models<small>McGill · undergraduate · 2026</small></li>
+          <li>Safety effects of road weather information systems<small>Alberta · M.Sc. co-supervision · 2020–2021</small></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TALKS ================= -->
+  <section id="talks">
+    <h2><span class="num">05</span>Selected Talks</h2>
+    <ul class="timeline">
+      <li><div class="when">Oct 2027 · upcoming</div><div class="what"><b>Multi-Agent Decision Intelligence for Resilient Winter Transportation: Integrating Heterogeneous Evidence under Uncertainty</b><span>PIARC – World Road Association, Vancouver</span></div></li>
+      <li><div class="when">Jan 2027 · upcoming</div><div class="what"><b>Human-Machine Collaborative Intelligence for Resilient Winter Transportation: A Conversational Multi-Agent Framework</b><span>106th TRB Annual Meeting, Washington, D.C.</span></div></li>
+      <li><div class="when">Nov 2026</div><div class="what"><b>Direct and Spillover Effects of Traffic Safety Interventions on Road Networks</b><span>Invited seminar, Association québécoise des transports (AQTr), Montréal</span></div></li>
+      <li><div class="when">Jul 2026</div><div class="what"><b>Direct and Spillover Effects of Traffic Safety Interventions on Road Networks</b><span>Invited seminar, BIRS Workshop on Statistical Modeling for Transportation, Banff</span></div></li>
+      <li><div class="when">Jul 2026</div><div class="what"><b>Human-Machine Collaborative Intelligence in Advancing Resilient Transportation</b><span>Invited seminar, Jiangsu University</span></div></li>
+      <li><div class="when">Nov 2025</div><div class="what"><b>Toward smarter deployment of driver feedback signs: A network-based spatial Bayesian evaluation</b><span>ConTraLog Mex-Can 2025, Mexico City</span></div></li>
+      <li><div class="when">Sep 2024</div><div class="what"><b>Towards Strategic and Equitable RWIS Network Planning and Management</b><span>Invited workshop, IEEE ITSC Workshop on Equity, Accessibility, and Inclusiveness, Edmonton</span></div></li>
+    </ul>
+    <details>
+      <summary>More talks</summary>
+      <ul class="timeline">
+        <li><div class="when">Nov 2025</div><div class="what"><b>Adaptive transportation systems: Integrating climate variability into ITS and sensor strategies</b><span>ConTraLog Mex-Can 2025, Mexico City</span></div></li>
+        <li><div class="when">Apr 2025</div><div class="what"><b>Advancing Smart and Sustainable Transportation via AI and Geostatistics</b><span>Invited seminar, Jiangsu University</span></div></li>
+        <li><div class="when">Jan 2022</div><div class="what"><b>Optimization Models for Snowplow Routes and Depot Locations: A Real-World Implementation</b><span>101st TRB Annual Meeting, Washington, D.C.</span></div></li>
+        <li><div class="when">Aug 2021</div><div class="what"><b>Spatial Mapping of Winter Road Surface Conditions via Deep Learning and Geostatistics</b><span>Invited webinar, ITE Canada (National Capital Section)</span></div></li>
+        <li><div class="when">Jan 2021</div><div class="what"><b>A Citywide Location-Allocation Framework for Driver Feedback Signs</b><span>100th TRB Annual Meeting, Washington, D.C.</span></div></li>
+        <li><div class="when">Jan 2021</div><div class="what"><b>Spatial Mapping of Winter Road Surface Conditions Using Geostatistics</b><span>Invited panel, AKR40 Committee, 100th TRB Annual Meeting</span></div></li>
+        <li><div class="when">Dec 2020</div><div class="what"><b>Advancing Winter Transportation Safety, Mobility, and Sustainability</b><span>Invited guest lecture, Shandong University (with Dr. Tae J. Kwon)</span></div></li>
+        <li><div class="when">Nov 2020</div><div class="what"><b>A Safety Assessment of Driver Feedback Signs and Development of Expansion Program</b><span>Invited webinar, ITE Canada (Northern Alberta Section)</span></div></li>
+      </ul>
+    </details>
+  </section>
+
+  <!-- ================= AWARDS & SERVICE ================= -->
+  <section id="awards">
+    <h2><span class="num">06</span>Awards &amp; Service</h2>
+    <div class="two-col">
+      <div>
+        <h3 style="margin-top:0">Selected Honours</h3>
+        <ul class="compact">
+          <li>Nominee, AQTr Inspiring Young Professional Award<small>Pending</small></li>
+          <li>Nominee, McGill Postdoctoral Mentorship Award<small>Pending</small></li>
+          <li>KCSFE Graduate Scholarship<small>Korean Canadian Scholarship Foundation · 2024</small></li>
+          <li>Martha Piper Award<small>GSA, University of Alberta · 2024</small></li>
+          <li>FEGRS Best Oral Presentation Award<small>Faculty of Engineering, University of Alberta · 2023</small></li>
+          <li>CITE Stantec Paper Competition Award<small>Canadian Institute of Transportation Engineers · 2021, 2022</small></li>
+          <li>Transport Canada Scholarship<small>Canadian Transportation Research Forum · 2021</small></li>
+          <li>ITE Student Paper Competition Award<small>Institute of Transportation Engineers · 2021</small></li>
+          <li>CARSP Student Paper (2nd) &amp; Poster (3rd) Competitions<small>Canadian Association of Road Safety Professionals · 2021</small></li>
+          <li>Departmental Nominee, WAGS-ProQuest Distinguished Master’s Thesis Award<small>University of Alberta · 2020</small></li>
+          <li>Chinese National Scholarship<small>Ministry of Education, China · 2016</small></li>
+        </ul>
+      </div>
+      <div>
+        <h3 style="margin-top:0">Professional Service</h3>
+        <ul class="compact">
+          <li>Event Co-Organizer, ITE Québec: Entrepreneurship in Transportation<small>Montréal · 2026</small></li>
+          <li>Session Co-Organizer, IEEE ITSC<small>Naples · 2026</small></li>
+          <li>Session Co-Chair, ConTraLog Mex-Can<small>Mexico City · 2025</small></li>
+          <li>Local Organizer &amp; Session Co-Chair, ISTDM<small>Montréal · 2025</small></li>
+          <li>Local Organizer, IEEE ITSC<small>Edmonton · 2024</small></li>
+          <li>Executive Board, ITE Student Chapter, University of Alberta<small>2018–2020</small></li>
+        </ul>
+        <h3>Journal Reviewer</h3>
+        <p style="font-size:0.9rem;color:var(--ink-soft);margin:0">Transportation Research Part A · Transportation Research Record · Transportation Research Interdisciplinary Perspectives · Expert Systems with Applications · Scientific Reports · Journal of Advanced Transportation · Journal of Cold Regions Engineering · Canadian Journal of Civil Engineering · Journal of Traffic and Transportation Engineering · IEEE SMC Society · Journal of Industrial Safety</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EDUCATION & CONTACT ================= -->
+  <section id="contact">
+    <h2><span class="num">07</span>Experience, Education &amp; Contact</h2>
+    <ul class="timeline" style="margin-bottom:32px">
+      <li><div class="when">Apr 2025 – Present</div><div class="what"><b>Postdoctoral Researcher</b><span>Department of Civil Engineering, McGill University, Montréal</span></div></li>
+      <li><div class="when">Jan 2025 – Present</div><div class="what"><b>Research Associate</b><span>Department of Civil &amp; Environmental Engineering, University of Alberta, Edmonton (full-time Jan–Mar 2025; part-time since)</span></div></li>
+      <li><div class="when">Industry</div><div class="what"><b>Industry Research Project with CurbIQ at Arcadis</b><span>Led a project exploring AI-enabled real-time parking utilization monitoring and prediction.</span></div></li>
+      <li><div class="when">Apr 2018 – Dec 2024</div><div class="what"><b>Research Assistant</b><span>Department of Civil &amp; Environmental Engineering, University of Alberta, Edmonton</span></div></li>
+    </ul>
+    <div class="two-col">
+      <div>
+        <ul class="compact">
+          <li><b>Ph.D., Transportation Engineering</b>, University of Alberta, 2024<small>Advancing Winter Road Surface Condition Monitoring Through Deep Learning and Geostatistics · Supervisor: Dr. Tae J. Kwon</small></li>
+          <li><b>M.Sc., Transportation Engineering</b>, University of Alberta, 2019<small>Evaluating the Safety Effects of Driver Feedback Signs and Citywide Implementation Strategies · Supervisors: Dr. Tae J. Kwon, Dr. Karim El-Basyouny</small></li>
+          <li><b>B.Sc., Transportation Engineering</b>, Hebei University of Engineering, 2017</li>
+        </ul>
+      </div>
+      <div>
+        <p style="margin-top:8px">I welcome collaborations with researchers, transportation agencies, and industry partners on traffic safety, resilient transportation, and decision support.</p>
+        <p><b>Email:</b> <a href="mailto:mingjian.wu@mcgill.ca">mingjian.wu@mcgill.ca</a><br>
+           <b>Office:</b> Department of Civil Engineering, McGill University, Montréal, QC, Canada</p>
+        <a class="btn primary" href="assets/Mingjian_Wu_CV.pdf" target="_blank" rel="noopener">Download full CV</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  © <span id="yr">2026</span> Mingjian Wu · Last updated December 2026
+</footer>
+<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>
