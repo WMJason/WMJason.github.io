@@ -20,12 +20,12 @@
     <button class="nav-toggle" aria-label="Menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">&#9776;</button>
     <ul class="nav-links" onclick="this.classList.remove('open')">
       <li><a href="#research">Research</a></li>
-      <li><a href="#featured">Featured Work</a></li>
+      <li><a href="#innovations">Innovations</a></li>
+      <li><a href="#featured">Work</a></li>
       <li><a href="#publications">Publications</a></li>
-      <li><a href="#projects">Projects</a></li>
       <li><a href="#teaching">Teaching</a></li>
       <li><a href="#talks">Talks</a></li>
-      <li><a href="#awards">Awards</a></li>
+      <li><a href="#collaborate">Collaborate</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </div>
@@ -41,21 +41,23 @@
     <img class="portrait" src="assets/Mingjian%20Wu_photo.png" alt="Mingjian Wu">
 
     <div>
+      <p class="eyebrow">Researcher · Innovator · Decision Scientist</p>
       <h1>Mingjian Wu, Ph.D.</h1>
-      <p class="tagline">Decision Intelligence · Safety &amp; Resilience · Causal Inference · Spatiotemporal Analytics</p>
-      <div class="affil">
+      <p class="headline">Turning transportation intelligence into better decisions.</p>
+      <p class="lede">
+        I develop scientific methods and intelligent technologies that help transportation agencies and partners
+        understand risks, evaluate what works, and make better infrastructure and operational decisions, with a focus on
+        <strong>traffic safety</strong> and <strong>winter transportation resilience</strong>.
+      </p>
+      <p class="tagline">Decision Intelligence · Causal Inference · Spatiotemporal Analytics · Optimization</p>
+      <div class="affil small">
         <div><strong>Postdoctoral Researcher</strong>, Department of Civil Engineering, McGill University · Montréal, QC</div>
         <div><strong>Research Associate</strong> (part-time), Dept. of Civil &amp; Environmental Engineering, University of Alberta · Edmonton, AB</div>
       </div>
-      <p class="lede">
-        From understanding transportation systems to determining how best to improve them. My research in
-        <strong>Transportation Decision Intelligence</strong> connects what we can observe and predict, what we can
-        establish through causal evidence, and what we should do under uncertainty — with applications in traffic
-        safety and winter transportation resilience.
-      </p>
       <div class="links">
-        <a class="btn primary" href="assets/Mingjian_Wu_CV.pdf" target="_blank" rel="noopener">CV (PDF)</a>
-        <a class="btn" href="mailto:mingjian.wu@mcgill.ca">mingjian.wu@mcgill.ca</a>
+        <a class="btn primary" href="#innovations">Explore innovations</a>
+        <a class="btn primary ghost" href="#collaborate">Work with me</a>
+        <a class="btn" href="assets/Mingjian_Wu_CV.pdf" target="_blank" rel="noopener">CV (PDF)</a>
         <a class="btn" href="https://scholar.google.ca/citations?hl=en&amp;user=6Qf-lVwAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
         <a class="btn" href="https://orcid.org/0000-0002-6531-1251" target="_blank" rel="noopener">ORCID</a>
         <a class="btn" href="https://www.linkedin.com/in/mingjian-wu-95584312b/" target="_blank" rel="noopener">LinkedIn</a>
@@ -112,11 +114,37 @@
     </ul>
   </section>
 
+  <!-- ================= INNOVATIONS ================= -->
+  <section id="innovations">
+    <h2><span class="num">02</span>Innovations</h2>
+    <p class="section-lede">Translating research into tools that agencies can use. Each is at a different stage of development, as noted.</p>
+    <div class="inns">
+      <article class="inn">
+        <span class="status">Commercialization initiative</span>
+        <h3>IntelliSafe</h3>
+        <p class="inn-lede">An AI- and GIS-driven decision-support platform for planning where and how to deploy traffic safety interventions.</p>
+        <dl><div class="inn-row"><dt>Problem</dt><dd>Safety budgets are limited, and countermeasures are often placed without credible evidence of what works or how effects spread across the network.</dd></div><div class="inn-row"><dt>For</dt><dd>Municipal and provincial transportation agencies, road safety teams</dd></div><div class="inn-row"><dt>Approach</dt><dd>Combines causal estimates of countermeasure effects (including spillover) with baseline risk and optimization to prioritize deployment.</dd></div><div class="inn-row"><dt>Status</dt><dd>Market validation: Lab2Market – Mitacs Business Strategy Internship, Jan–May 2027</dd></div></dl>
+      </article>
+      <article class="inn">
+        <span class="status">Research prototype</span>
+        <h3>Winter Road Intelligence</h3>
+        <p class="inn-lede">AI-enabled monitoring and decision support for winter road operations.</p>
+        <dl><div class="inn-row"><dt>Problem</dt><dd>Road weather stations are sparse, so agencies see conditions at a few points rather than across the network.</dd></div><div class="inn-row"><dt>For</dt><dd>Winter maintenance operators, DOTs, municipalities</dd></div><div class="inn-row"><dt>Approach</dt><dd>Computer vision on RWIS and fleet dashcam imagery, geostatistical mapping, and a web platform for real-time monitoring and spatial analysis.</dd></div><div class="inn-row"><dt>Status</dt><dd>Research prototype developed with the Aurora Program (FHWA pooled fund); early market discovery via the Business Development Support program (2022)</dd></div></dl>
+      </article>
+      <article class="inn">
+        <span class="status">Research &amp; method development</span>
+        <h3>Network-Wide Intervention Optimization</h3>
+        <p class="inn-lede">Methods that turn causal evidence into resource-allocation decisions under uncertainty.</p>
+        <dl><div class="inn-row"><dt>Problem</dt><dd>Effect estimates are uncertain and vary by location, yet deployment decisions usually treat them as fixed.</dd></div><div class="inn-row"><dt>For</dt><dd>Agencies planning safety programs and sensor or infrastructure investments</dd></div><div class="inn-row"><dt>Approach</dt><dd>Robust and adaptive optimization that evaluates deployment strategies across plausible effect scenarios, including when to act versus gather more evidence.</dd></div><div class="inn-row"><dt>Status</dt><dd>Active research at McGill University</dd></div></dl>
+      </article>
+    </div>
+  </section>
+
   <!-- ================= FEATURED WORK =================
        Add images to assets/projects/ with these file names (any figure, map or screenshot, ideally ~1200x750).
        Cards without an image show a coloured placeholder. -->
   <section id="featured">
-    <h2><span class="num">02</span>Featured Work</h2>
+    <h2><span class="num">03</span>Featured Work</h2>
     <div class="works">
       <article class="work">
         <div class="work-img"><img src="assets/projects/network-safety.jpg" alt="Network-Wide Effects of Safety Countermeasures" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()"><span>Traffic Safety · Causal Inference</span></div>
@@ -177,7 +205,7 @@
 
   <!-- ================= PUBLICATIONS ================= -->
   <section id="publications">
-    <h2><span class="num">03</span>Publications</h2>
+    <h2><span class="num">04</span>Publications</h2>
 
     <h3>Manuscripts Under Review</h3>
     <ol class="pubs">
@@ -226,7 +254,7 @@
 
   <!-- ================= PROJECTS ================= -->
   <section id="projects">
-    <h2><span class="num">04</span>Sponsored Research &amp; Innovation</h2>
+    <h2><span class="num">05</span>Sponsored Research</h2>
     <ul class="timeline">
       <li><div class="when">Apr 2025 – Present</div><div class="what"><b>Emerging Technologies and Road Safety: Innovations, Challenges, and Opportunities</b><span>Société de l’assurance automobile du Québec (SAAQ) · Postdoctoral Researcher</span></div></li>
       <li><div class="when">Jan 2025 – Present</div><div class="what"><b>Improving Accuracy of AAWDT and AADT Volume Estimations</b><span>City of Edmonton · Postdoctoral Researcher</span></div></li>
@@ -240,16 +268,11 @@
       <li><div class="when">Jun 2017 – Aug 2017</div><div class="what"><b>City Bus Routes Optimization</b><span>Zhenjiang Transportation Administration · Lead Undergraduate Researcher</span></div></li>
     </ul>
 
-    <h3>Technology Translation</h3>
-    <ul class="timeline">
-      <li><div class="when">Jan 2027 – May 2027</div><div class="what"><b>Lab2Market – Mitacs Business Strategy Internship</b><span>Commercialization Lead for IntelliSafe, an AI- and GIS-driven decision-support platform for optimizing traffic safety interventions and resilient infrastructure deployment.</span></div></li>
-      <li><div class="when">Feb 2022 – Jul 2022</div><div class="what"><b>Business Development Support (BDS) Program</b><span>Technology Lead · Market discovery and commercial feasibility of an AI-enabled winter road maintenance decision-support technology (University of Alberta).</span></div></li>
-    </ul>
   </section>
 
   <!-- ================= TEACHING & MENTORING ================= -->
   <section id="teaching">
-    <h2><span class="num">05</span>Teaching &amp; Mentoring</h2>
+    <h2><span class="num">06</span>Teaching &amp; Mentoring</h2>
     <div class="two-col">
       <div>
         <h3 style="margin-top:0">Teaching</h3>
@@ -277,7 +300,7 @@
 
   <!-- ================= TALKS ================= -->
   <section id="talks">
-    <h2><span class="num">06</span>Selected Talks</h2>
+    <h2><span class="num">07</span>Selected Talks</h2>
     <ul class="timeline">
       <li><div class="when">Oct 2027 · upcoming</div><div class="what"><b>Multi-Agent Decision Intelligence for Resilient Winter Transportation: Integrating Heterogeneous Evidence under Uncertainty</b><span>PIARC – World Road Association, Vancouver</span></div></li>
       <li><div class="when">Jan 2027 · upcoming</div><div class="what"><b>Human-Machine Collaborative Intelligence for Resilient Winter Transportation: A Conversational Multi-Agent Framework</b><span>106th TRB Annual Meeting, Washington, D.C.</span></div></li>
@@ -304,7 +327,7 @@
 
   <!-- ================= AWARDS & SERVICE ================= -->
   <section id="awards">
-    <h2><span class="num">07</span>Awards &amp; Service</h2>
+    <h2><span class="num">08</span>Awards &amp; Service</h2>
     <div class="two-col">
       <div>
         <h3 style="margin-top:0">Selected Honours</h3>
@@ -338,9 +361,23 @@
     </div>
   </section>
 
+  <!-- ================= COLLABORATE ================= -->
+  <section id="collaborate">
+    <h2><span class="num">09</span>Work With Me</h2>
+    <p class="section-lede">I work with transportation agencies, industry, and researchers on problems where better evidence can lead to better decisions. Areas where I can contribute:</p>
+    <div class="collab">
+      <div><h3>Safety evaluation &amp; investment analysis</h3><p>Before–after and causal evaluation of countermeasures, network-wide effects, and prioritizing where to deploy them.</p></div>
+      <div><h3>Winter transportation intelligence</h3><p>Road condition monitoring, sensor network planning, and decision support for winter operations.</p></div>
+      <div><h3>Data &amp; AI for transportation decisions</h3><p>Assessing where AI, spatiotemporal analytics, and optimization can add value, and what data they need.</p></div>
+      <div><h3>Research partnerships</h3><p>Sponsored research, joint proposals, student projects, and technology development.</p></div>
+      <div><h3>Speaking &amp; training</h3><p>Invited talks, workshops, and guest lectures on safety evaluation, causal inference, and winter transportation.</p></div>
+    </div>
+    <div class="links"><a class="btn primary" href="mailto:mingjian.wu@mcgill.ca?subject=Collaboration%20inquiry">Get in touch</a></div>
+  </section>
+
   <!-- ================= EDUCATION & CONTACT ================= -->
   <section id="contact">
-    <h2><span class="num">08</span>Experience, Education &amp; Contact</h2>
+    <h2><span class="num">10</span>Experience, Education &amp; Contact</h2>
     <ul class="timeline" style="margin-bottom:32px">
       <li><div class="when">Apr 2025 – Present</div><div class="what"><b>Postdoctoral Researcher</b><span>Department of Civil Engineering, McGill University, Montréal</span></div></li>
       <li><div class="when">Jan 2025 – Present</div><div class="what"><b>Research Associate</b><span>Department of Civil &amp; Environmental Engineering, University of Alberta, Edmonton (full-time Jan–Mar 2025; part-time since)</span></div></li>
