@@ -20,6 +20,7 @@
     <button class="nav-toggle" aria-label="Menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">&#9776;</button>
     <ul class="nav-links" onclick="this.classList.remove('open')">
       <li><a href="#research">Research</a></li>
+      <li><a href="#featured">Featured Work</a></li>
       <li><a href="#publications">Publications</a></li>
       <li><a href="#projects">Projects</a></li>
       <li><a href="#teaching">Teaching</a></li>
@@ -37,7 +38,7 @@
     <!-- To use a photo: add assets/photo.jpg and replace this div with
          <img class="portrait" src="assets/photo.jpg" alt="Mingjian Wu"> -->
     <!-- <div class="portrait" aria-hidden="true">MW</div>-->
-    <img class="portrait" src="assets/Mingjian Wu_photo.png" alt="Mingjian Wu">
+    <img class="portrait" src="assets/Mingjian%20Wu_photo.png" alt="Mingjian Wu">
 
     <div>
       <h1>Mingjian Wu, Ph.D.</h1>
@@ -55,12 +56,10 @@
       <div class="links">
         <a class="btn primary" href="assets/Mingjian_Wu_CV.pdf" target="_blank" rel="noopener">CV (PDF)</a>
         <a class="btn" href="mailto:mingjian.wu@mcgill.ca">mingjian.wu@mcgill.ca</a>
-        <!-- TODO: paste your profile URLs and uncomment
-        <a class="btn" href="GOOGLE_SCHOLAR_URL" target="_blank" rel="noopener">Google Scholar</a>
-        <a class="btn" href="https://orcid.org/YOUR-ORCID-ID" target="_blank" rel="noopener">ORCID</a>
-        <a class="btn" href="LINKEDIN_URL" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://scholar.google.ca/citations?hl=en&amp;user=6Qf-lVwAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+        <a class="btn" href="https://orcid.org/0000-0002-6531-1251" target="_blank" rel="noopener">ORCID</a>
+        <a class="btn" href="https://www.linkedin.com/in/mingjian-wu-95584312b/" target="_blank" rel="noopener">LinkedIn</a>
         <a class="btn" href="https://github.com/WMJason" target="_blank" rel="noopener">GitHub</a>
-        -->
       </div>
     </div>
   </header>
@@ -113,9 +112,72 @@
     </ul>
   </section>
 
+  <!-- ================= FEATURED WORK =================
+       Add images to assets/projects/ with these file names (any figure, map or screenshot, ideally ~1200x750).
+       Cards without an image show a coloured placeholder. -->
+  <section id="featured">
+    <h2><span class="num">02</span>Featured Work</h2>
+    <div class="works">
+      <article class="work">
+        <div class="work-img"><img src="assets/projects/network-safety.jpg" alt="Network-Wide Effects of Safety Countermeasures" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()"><span>Traffic Safety · Causal Inference</span></div>
+        <div class="work-body">
+          <div class="tag">Traffic Safety · Causal Inference</div>
+          <h3>Network-Wide Effects of Safety Countermeasures</h3>
+          <p>Spatially structured empirical Bayes and doubly robust frameworks that estimate the direct and spillover effects of countermeasures such as driver feedback signs across urban road networks.</p>
+          <p class="ref">Accident Analysis &amp; Prevention (2026) · TR Part C (under review)</p>
+        </div>
+      </article>
+      <article class="work">
+        <div class="work-img"><img src="assets/projects/rsc-xai.jpg" alt="Interpretable Winter Road Condition Recognition" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()"><span>Computer Vision · Explainable AI</span></div>
+        <div class="work-body">
+          <div class="tag">Computer Vision · Explainable AI</div>
+          <h3>Interpretable Winter Road Condition Recognition</h3>
+          <p>Deep learning models that classify road surface conditions from RWIS cameras and fleet dashcams, with explainable AI to show what the models attend to.</p>
+          <p class="ref">J. Transp. Eng. Part A (2025) · Cold Regions Sci. Tech. (2026)</p>
+        </div>
+      </article>
+      <article class="work">
+        <div class="work-img"><img src="assets/projects/rsc-mapping.jpg" alt="Continuous Mapping of Winter Road Conditions" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()"><span>Geostatistics · Winter Resilience</span></div>
+        <div class="work-body">
+          <div class="tag">Geostatistics · Winter Resilience</div>
+          <h3>Continuous Mapping of Winter Road Conditions</h3>
+          <p>Hybrid geostatistical techniques that turn sparse station observations into continuous, network-level maps of winter road surface conditions.</p>
+          <p class="ref">J. Cold Regions Eng. (2022) · Cold Regions Sci. Tech. (2024)</p>
+        </div>
+      </article>
+      <article class="work">
+        <div class="work-img"><img src="assets/projects/web-platform.jpg" alt="AI-Driven Road Condition Monitoring Platform" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()"><span>Decision Support</span></div>
+        <div class="work-body">
+          <div class="tag">Decision Support</div>
+          <h3>AI-Driven Road Condition Monitoring Platform</h3>
+          <p>A web platform for real-time winter road condition monitoring and spatial analysis, developed to support maintenance operations.</p>
+          <p class="ref">TR Interdisciplinary Perspectives (2025)</p>
+        </div>
+      </article>
+      <article class="work">
+        <div class="work-img"><img src="assets/projects/traffic-volume.jpg" alt="Citywide Traffic Volume Estimation" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()"><span>Spatiotemporal Analytics</span></div>
+        <div class="work-body">
+          <div class="tag">Spatiotemporal Analytics</div>
+          <h3>Citywide Traffic Volume Estimation</h3>
+          <p>Network geostatistical and multi-source methods for estimating AADT and AAWDT across the City of Edmonton, plus optimal traffic counter placement.</p>
+          <p class="ref">Can. J. Civ. Eng. (2023, Editor’s Choice) · City of Edmonton</p>
+        </div>
+      </article>
+      <article class="work">
+        <div class="work-img"><img src="assets/projects/snowplow.jpg" alt="Snowplow Route and Depot Optimization" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()"><span>Optimization · Operations</span></div>
+        <div class="work-body">
+          <div class="tag">Optimization · Operations</div>
+          <h3>Snowplow Route and Depot Optimization</h3>
+          <p>Optimization models for snowplow routes and depot locations, implemented with a real-world operations partner.</p>
+          <p class="ref">Transportation Research Record (2022) · CIMA+</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
   <!-- ================= PUBLICATIONS ================= -->
   <section id="publications">
-    <h2><span class="num">02</span>Publications</h2>
+    <h2><span class="num">03</span>Publications</h2>
 
     <h3>Manuscripts Under Review</h3>
     <ol class="pubs">
@@ -164,7 +226,7 @@
 
   <!-- ================= PROJECTS ================= -->
   <section id="projects">
-    <h2><span class="num">03</span>Sponsored Research &amp; Innovation</h2>
+    <h2><span class="num">04</span>Sponsored Research &amp; Innovation</h2>
     <ul class="timeline">
       <li><div class="when">Apr 2025 – Present</div><div class="what"><b>Emerging Technologies and Road Safety: Innovations, Challenges, and Opportunities</b><span>Société de l’assurance automobile du Québec (SAAQ) · Postdoctoral Researcher</span></div></li>
       <li><div class="when">Jan 2025 – Present</div><div class="what"><b>Improving Accuracy of AAWDT and AADT Volume Estimations</b><span>City of Edmonton · Postdoctoral Researcher</span></div></li>
@@ -187,7 +249,7 @@
 
   <!-- ================= TEACHING & MENTORING ================= -->
   <section id="teaching">
-    <h2><span class="num">04</span>Teaching &amp; Mentoring</h2>
+    <h2><span class="num">05</span>Teaching &amp; Mentoring</h2>
     <div class="two-col">
       <div>
         <h3 style="margin-top:0">Teaching</h3>
@@ -215,7 +277,7 @@
 
   <!-- ================= TALKS ================= -->
   <section id="talks">
-    <h2><span class="num">05</span>Selected Talks</h2>
+    <h2><span class="num">06</span>Selected Talks</h2>
     <ul class="timeline">
       <li><div class="when">Oct 2027 · upcoming</div><div class="what"><b>Multi-Agent Decision Intelligence for Resilient Winter Transportation: Integrating Heterogeneous Evidence under Uncertainty</b><span>PIARC – World Road Association, Vancouver</span></div></li>
       <li><div class="when">Jan 2027 · upcoming</div><div class="what"><b>Human-Machine Collaborative Intelligence for Resilient Winter Transportation: A Conversational Multi-Agent Framework</b><span>106th TRB Annual Meeting, Washington, D.C.</span></div></li>
@@ -242,7 +304,7 @@
 
   <!-- ================= AWARDS & SERVICE ================= -->
   <section id="awards">
-    <h2><span class="num">06</span>Awards &amp; Service</h2>
+    <h2><span class="num">07</span>Awards &amp; Service</h2>
     <div class="two-col">
       <div>
         <h3 style="margin-top:0">Selected Honours</h3>
@@ -278,7 +340,7 @@
 
   <!-- ================= EDUCATION & CONTACT ================= -->
   <section id="contact">
-    <h2><span class="num">07</span>Experience, Education &amp; Contact</h2>
+    <h2><span class="num">08</span>Experience, Education &amp; Contact</h2>
     <ul class="timeline" style="margin-bottom:32px">
       <li><div class="when">Apr 2025 – Present</div><div class="what"><b>Postdoctoral Researcher</b><span>Department of Civil Engineering, McGill University, Montréal</span></div></li>
       <li><div class="when">Jan 2025 – Present</div><div class="what"><b>Research Associate</b><span>Department of Civil &amp; Environmental Engineering, University of Alberta, Edmonton (full-time Jan–Mar 2025; part-time since)</span></div></li>
@@ -296,7 +358,8 @@
       <div>
         <p style="margin-top:8px">I welcome collaborations with researchers, transportation agencies, and industry partners on traffic safety, resilient transportation, and decision support.</p>
         <p><b>Email:</b> <a href="mailto:mingjian.wu@mcgill.ca">mingjian.wu@mcgill.ca</a><br>
-           <b>Office:</b> Department of Civil Engineering, McGill University, Montréal, QC, Canada</p>
+           <b>Office:</b> Department of Civil Engineering, McGill University, Montréal, QC, Canada<br>
+           <b>Profiles:</b> <a href="https://scholar.google.ca/citations?hl=en&amp;user=6Qf-lVwAAAAJ" target="_blank" rel="noopener">Google Scholar</a> · <a href="https://orcid.org/0000-0002-6531-1251" target="_blank" rel="noopener">ORCID</a> · <a href="https://www.linkedin.com/in/mingjian-wu-95584312b/" target="_blank" rel="noopener">LinkedIn</a></p>
         <a class="btn primary" href="assets/Mingjian_Wu_CV.pdf" target="_blank" rel="noopener">Download full CV</a>
       </div>
     </div>
