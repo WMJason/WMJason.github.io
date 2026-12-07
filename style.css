@@ -126,6 +126,21 @@ h3 { font-size: 1.15rem; margin: 32px 0 12px; }
 .collab h3 { margin: 0 0 6px; font-size: 1rem; }
 .collab p { margin: 0; font-size: .88rem; color: var(--ink-soft); }
 
+/* ---------- Beyond research ---------- */
+.beyond { display: grid; grid-template-columns: 5fr 7fr; gap: 36px; align-items: start; }
+.beyond-text h3 { margin: 0 0 12px; font-size: 1.3rem; }
+.beyond-text p { color: var(--ink-soft); margin: 0 0 14px; }
+.bb-stats { list-style: none; padding: 0; margin: 22px 0 0; display: flex; gap: 0; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; background: var(--card); }
+.bb-stats li { flex: 1; padding: 14px 16px; border-left: 1px solid var(--line); }
+.bb-stats li:first-child { border-left: 0; }
+.bb-stats b { display: block; font-family: var(--serif); font-size: 1.5rem; color: var(--accent); line-height: 1.15; }
+.bb-stats span { font-size: .78rem; color: var(--muted); }
+.bb-photos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.bb-photo { margin: 0; aspect-ratio: 4 / 5; border-radius: 6px; overflow: hidden; background: #eef0f2; }
+.bb-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; transition: transform .4s; }
+.bb-photo:hover img { transform: scale(1.04); }
+.bb-photo.empty { background: linear-gradient(160deg, var(--mcgill) 0%, #6e0f1a 100%); opacity: .85; }
+
 /* ---------- Featured work ---------- */
 .works { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
 .work { background: var(--card); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; display: flex; flex-direction: column; transition: box-shadow .2s, transform .2s; }
@@ -175,7 +190,7 @@ footer { border-top: 1px solid var(--line); padding: 32px 24px; text-align: cent
   .portrait { width: 140px; height: 160px; font-size: 2.6rem; }
   .hero h1 { font-size: 2.1rem; }
   .metrics { grid-template-columns: repeat(2, 1fr); }
-  .pillars, .two-col, .works, .inns, .collab { grid-template-columns: 1fr; }
+  .pillars, .two-col, .works, .inns, .collab, .beyond { grid-template-columns: 1fr; }
   .headline { font-size: 1.35rem; }
   .timeline li { grid-template-columns: 1fr; gap: 2px; }
   .nav-toggle { display: block; }
