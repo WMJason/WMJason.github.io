@@ -22,14 +22,13 @@
     <a class="brand" href="#top">Mingjian Wu</a>
     <button class="nav-toggle" aria-label="Menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">&#9776;</button>
     <ul class="nav-links" onclick="this.classList.remove('open')">
+      <li><a href="#beliefs">Beliefs</a></li>
       <li><a href="#research">Research</a></li>
       <li><a href="#innovations">Innovations</a></li>
       <li><a href="#featured">Work</a></li>
-      <li><a href="#publications">Publications</a></li>
-      <li><a href="#teaching">Teaching</a></li>
-      <li><a href="#talks">Talks</a></li>
-      <li><a href="#collaborate">Collaborate</a></li>
       <li><a href="#beyond">Beyond</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#collaborate">Collaborate</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </div>
@@ -45,13 +44,17 @@
     <img class="portrait" src="assets/Mingjian%20Wu_photo.png" alt="Mingjian Wu">
 
     <div>
-      <p class="eyebrow">Researcher · Innovator · Decision Scientist</p>
+      <p class="eyebrow">Decision Scientist · Researcher · Pro Bodybuilder</p>
       <h1>Mingjian Wu, Ph.D.</h1>
       <p class="headline">Turning transportation intelligence into better decisions.</p>
       <p class="lede">
         I develop scientific methods and intelligent technologies that help transportation agencies and partners
         understand risks, evaluate what works, and make better infrastructure and operational decisions, with a focus on
         <strong>traffic safety</strong> and <strong>winter transportation resilience</strong>.
+      </p>
+      <p class="lede">
+        Outside research, I am a <strong>professional bodybuilder</strong> with almost 13 years of training.
+        Both worlds taught me the same lesson: progress comes from honestly measuring what actually happened.
       </p>
       <p class="tagline">Decision Intelligence · Causal Inference · Spatiotemporal Analytics · Optimization</p>
       <div class="affil small">
@@ -72,14 +75,25 @@
 
   <div class="metrics">
     <div class="metric"><b>19+</b><span>Peer-reviewed journal papers</span></div>
-    <div class="metric"><b>25+</b><span>Conference papers &amp; presentations</span></div>
+    <div class="metric"><b>3</b><span>Innovations in development</span></div>
     <div class="metric"><b>10</b><span>Sponsored research projects</span></div>
-    <div class="metric"><b>17+</b><span>Academic &amp; professional awards</span></div>
+    <div class="metric"><b>Pro</b><span>Bodybuilder · 13 years of training</span></div>
   </div>
 
-  <!-- ================= RESEARCH ================= -->
+  <!-- ================= WHAT I BELIEVE =================
+       Draft in Mingjian's voice; edit freely so every line is something you would defend in conversation. -->
+  <section id="beliefs">
+    <h2><span class="num">01</span>What I Believe</h2>
+    <p class="vision">Better decisions come from correctly understanding what actually happened.</p>
+    <ol class="beliefs">
+      <li><h3>The bottleneck is evaluation, not technology.</h3><p>Many transportation organizations keep investing in new sensors and AI pilots, but far fewer check rigorously whether last year&rsquo;s interventions actually worked. I have built many of those tools myself, which is exactly why I think the harder problem is learning from them.</p></li>
+      <li><h3>Prediction tells you what will happen. Causal evidence tells you what to do.</h3><p>A model that forecasts crashes well can still point you to the wrong intervention. Decisions need to know what changes outcomes, including effects that spill over onto nearby roads.</p></li>
+      <li><h3>Honest measurement beats motivation.</h3><p>Thirteen years of bodybuilding taught me what research later confirmed: you improve by tracking what really happened, admitting when the plan is not working, and adjusting with discipline and consistency.</p></li>
+    </ol>
+  </section>
+
   <section id="research">
-    <h2><span class="num">01</span>Research</h2>
+    <h2><span class="num">02</span>Research</h2>
     <p class="vision">
       Transportation networks are interconnected, dynamic, and only partially observable. I integrate
       spatiotemporal modeling, causal inference, and optimization to guide decisions about what interventions
@@ -118,9 +132,8 @@
     </ul>
   </section>
 
-  <!-- ================= INNOVATIONS ================= -->
   <section id="innovations">
-    <h2><span class="num">02</span>Innovations</h2>
+    <h2><span class="num">03</span>Innovations</h2>
     <p class="section-lede">Translating research into tools that agencies can use. Each is at a different stage of development, as noted.</p>
     <div class="inns">
       <article class="inn">
@@ -144,11 +157,8 @@
     </div>
   </section>
 
-  <!-- ================= FEATURED WORK =================
-       Add images to assets/projects/ with these file names (any figure, map or screenshot, ideally ~1200x750).
-       Cards without an image show a coloured placeholder. -->
   <section id="featured">
-    <h2><span class="num">03</span>Featured Work</h2>
+    <h2><span class="num">04</span>Featured Work</h2>
     <div class="works">
       <article class="work">
         <div class="work-img"><img src="assets/projects/network-safety.jpg" alt="Network-Wide Effects of Safety Countermeasures" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()"><span>Traffic Safety · Causal Inference</span></div>
@@ -207,18 +217,48 @@
     </div>
   </section>
 
-  <!-- ================= PUBLICATIONS ================= -->
-  <section id="publications">
-    <h2><span class="num">04</span>Publications</h2>
+  <section id="beyond">
+    <h2><span class="num">05</span>Beyond Research</h2>
+    <div class="beyond">
+      <div class="beyond-text">
+        <h3>Professional Bodybuilder</h3>
+        <p>Outside the lab, I have trained as a bodybuilder for almost 13 years, competing on stage and earning championship titles and a professional card.</p>
+        <p>Bodybuilding and research have more in common than people expect: long-term goals, disciplined daily routines, careful measurement, and adjusting the plan based on evidence. Both reward consistency more than shortcuts.</p>
+        <ul class="bb-stats">
+          <li><b>13</b><span>years of training</span></li>
+          <li><b>Pro</b><span>card holder</span></li>
+          <li><b>Champion</b><span>competitive titles</span></li>
+        </ul>
+      </div>
+      <div class="bb-photos">
+        <figure class="bb-photo"><img src="assets/personal/bodybuilding-1.jpg" alt="Mingjian Wu on stage" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()"></figure>
+        <figure class="bb-photo"><img src="assets/personal/bodybuilding-2.jpg" alt="Mingjian Wu bodybuilding competition" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()"></figure>
+        <figure class="bb-photo"><img src="assets/personal/bodybuilding-3.jpg" alt="Mingjian Wu training" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()"></figure>
+      </div>
+    </div>
+  </section>
 
-    <h3>Manuscripts Under Review</h3>
+  <section id="publications">
+    <h2><span class="num">06</span>Publications</h2>
+    <p class="section-lede">19 peer-reviewed journal articles, a book chapter, and technical reports for agencies. A selection is below; the full list is on <a href="https://scholar.google.ca/citations?hl=en&amp;user=6Qf-lVwAAAAJ" target="_blank" rel="noopener">Google Scholar</a> and further down this page.</p>
+    <h3>Selected Publications</h3>
+    <ol class="pubs">
+      <li><span class="me">Wu, M.</span>, Labbe, A., Schmidt, A. M., &amp; Miranda-Moreno, L. (2026). <span class="title">A spatially structured empirical Bayes framework for the evaluation of network-wide safety countermeasures.</span> <span class="venue">Accident Analysis &amp; Prevention</span>, 229, 108442.</li>
+      <li><span class="me">Wu, M.</span>, &amp; Kwon, T. J. (2025). <span class="title">From opacity to clarity: employing explainable AI to interpret CNN predictions on winter road conditions.</span> <span class="venue">Journal of Transportation Engineering, Part A: Systems</span>, 151(11), 04025093.</li>
+      <li><span class="me">Wu, M.</span>, &amp; Kwon, T. J. (2024). <span class="title">Weather event characterization: a catalyst for improved spatial mapping and benefit quantification in winter road maintenance.</span> <span class="venue">Cold Regions Science and Technology</span>, 104208.</li>
+      <li><span class="me">Wu, M.</span>, &amp; Kwon, T. J. (2023). <span class="title">Location–allocation strategies for traffic counters—a citywide deployment.</span> <span class="venue">Canadian Journal of Civil Engineering</span>, 50(10), 865–877. <span class="badge">Editor’s Choice</span></li>
+      <li><span class="me">Wu, M.</span>, El-Basyouny, K., &amp; Kwon, T. J. (2020). <span class="title">Before-and-after empirical Bayes evaluation of citywide installation of driver feedback signs.</span> <span class="venue">Transportation Research Record</span>, 2674(4), 419–427.</li>
+    </ol>
+    <details>
+      <summary>Manuscripts under review (3)</summary>
     <ol class="pubs">
       <li><span class="me">Wu, M.</span>, Yu, J., Lu, Y., Romero, J.-P., &amp; Miranda-Moreno, L. <span class="title">The Operational Value of Multi-Source Winter Road Condition Information: A Reproducible Simulation Framework for Sparse Monitoring.</span> <span class="venue">Transportation Research Part A: Policy and Practice</span>. <span class="badge review">Under review</span></li>
       <li><span class="me">Wu, M.</span>, Labbe, A., Schmidt, A. M., &amp; Miranda-Moreno, L. <span class="title">Evaluating Causal Safety Effects of Networkwide Traffic Countermeasures: A Doubly Robust Framework under Staggered Adoption and Spatial Network Interference.</span> <span class="venue">Transportation Research Part C: Emerging Technologies</span>. <span class="badge review">Under review</span></li>
       <li>Huynh, N., <span class="me">Wu, M.</span>, Schmidt, A. M., &amp; Kwon, T. <span class="title">Enhanced city-scale traffic volume estimation using multi-source data and network geostatistical boosting.</span> <span class="venue">Geo-spatial Information Science</span>. <span class="badge review">2nd-round review</span></li>
     </ol>
-
-    <h3>Peer-Reviewed Journal Articles</h3>
+    </details>
+    <details>
+      <summary>All journal articles (19) and book chapter</summary>
     <ol class="pubs">
       <li><span class="me">Wu, M.</span>, Fares, A., Kwon, T. J., &amp; Miranda-Moreno, L. (2026). <span class="title">A Comprehensive Review of Winter Road Surface Conditions Monitoring and Modeling: From Sensing to Decision Support for Sustainable and Resilient Transportation Systems.</span> <span class="venue">Transportation Research Record</span>.</li>
       <li>Fares, A., Yu, J., Zayed, T., Faris, N., Romero, J. P., <span class="me">Wu, M.</span>, Jiao, Y., &amp; Miranda-Moreno, L. (2026). <span class="title">A Data-Efficient Deep Learning Paradigm for Crack Segmentation Using Generative AI.</span> <span class="venue">Transportation Research Record</span>.</li>
@@ -240,12 +280,11 @@
       <li>Gu, L., <span class="me">Wu, M.</span>, &amp; Kwon, T. J. (2020). <span class="title">An enhanced spatial statistical method for continuous monitoring of winter road surface conditions.</span> <span class="venue">Canadian Journal of Civil Engineering</span>, 47(10), 1154–1165.</li>
       <li>Biswas, S., <span class="me">Wu, M.</span>, Melles, S. J., &amp; Kwon, T. J. (2019). <span class="title">Use of topography, weather zones, and semivariogram parameters to optimize road weather information system station density across large spatial scales.</span> <span class="venue">Transportation Research Record</span>, 2673(12), 301–311.</li>
     </ol>
-
-    <h3>Book Chapter</h3>
+      <h3>Book Chapter</h3>
     <ol class="pubs">
       <li><span class="me">Wu, M.</span>, Kwon, T. J., Fu, L., &amp; Wong, A. H. (2022). <span class="title">Advances in sustainable winter road maintenance and management for future smart cities.</span> In <span class="venue">The Rise of Smart Cities</span> (pp. 625–659). Butterworth-Heinemann.</li>
     </ol>
-
+    </details>
     <details>
       <summary>Technical reports (3)</summary>
       <ol class="pubs">
@@ -256,9 +295,25 @@
     </details>
   </section>
 
-  <!-- ================= PROJECTS ================= -->
-  <section id="projects">
-    <h2><span class="num">05</span>Sponsored Research</h2>
+  <section id="collaborate">
+    <h2><span class="num">07</span>Work With Me</h2>
+    <p class="section-lede">I work with transportation agencies, industry, and researchers on problems where better evidence can lead to better decisions. Areas where I can contribute:</p>
+    <div class="collab">
+      <div><h3>Safety evaluation &amp; investment analysis</h3><p>Before–after and causal evaluation of countermeasures, network-wide effects, and prioritizing where to deploy them.</p></div>
+      <div><h3>Winter transportation intelligence</h3><p>Road condition monitoring, sensor network planning, and decision support for winter operations.</p></div>
+      <div><h3>Data &amp; AI for transportation decisions</h3><p>Assessing where AI, spatiotemporal analytics, and optimization can add value, and what data they need.</p></div>
+      <div><h3>Research partnerships</h3><p>Sponsored research, joint proposals, student projects, and technology development.</p></div>
+      <div><h3>Speaking &amp; training</h3><p>Invited talks, workshops, and guest lectures on safety evaluation, causal inference, and winter transportation.</p></div>
+    </div>
+    <div class="links"><a class="btn primary" href="mailto:mingjian.wu@mcgill.ca?subject=Collaboration%20inquiry">Get in touch</a></div>
+  </section>
+
+  <section id="record">
+    <h2><span class="num">08</span>Academic Record</h2>
+    <p class="section-lede">Sponsored research, teaching, talks, and recognition. Click to expand.</p>
+    <details class="record">
+      <summary>Sponsored research projects (10)</summary>
+      <div class="record-body">
     <ul class="timeline">
       <li><div class="when">Apr 2025 – Present</div><div class="what"><b>Emerging Technologies and Road Safety: Innovations, Challenges, and Opportunities</b><span>Société de l’assurance automobile du Québec (SAAQ) · Postdoctoral Researcher</span></div></li>
       <li><div class="when">Jan 2025 – Present</div><div class="what"><b>Improving Accuracy of AAWDT and AADT Volume Estimations</b><span>City of Edmonton · Postdoctoral Researcher</span></div></li>
@@ -272,11 +327,11 @@
       <li><div class="when">Jun 2017 – Aug 2017</div><div class="what"><b>City Bus Routes Optimization</b><span>Zhenjiang Transportation Administration · Lead Undergraduate Researcher</span></div></li>
     </ul>
 
-  </section>
-
-  <!-- ================= TEACHING & MENTORING ================= -->
-  <section id="teaching">
-    <h2><span class="num">06</span>Teaching &amp; Mentoring</h2>
+      </div>
+    </details>
+    <details class="record">
+      <summary>Teaching &amp; mentoring</summary>
+      <div class="record-body">
     <div class="two-col">
       <div>
         <h3 style="margin-top:0">Teaching</h3>
@@ -300,11 +355,11 @@
         </ul>
       </div>
     </div>
-  </section>
-
-  <!-- ================= TALKS ================= -->
-  <section id="talks">
-    <h2><span class="num">07</span>Selected Talks</h2>
+      </div>
+    </details>
+    <details class="record">
+      <summary>Talks &amp; presentations</summary>
+      <div class="record-body">
     <ul class="timeline">
       <li><div class="when">Oct 2027 · upcoming</div><div class="what"><b>Multi-Agent Decision Intelligence for Resilient Winter Transportation: Integrating Heterogeneous Evidence under Uncertainty</b><span>PIARC – World Road Association, Vancouver</span></div></li>
       <li><div class="when">Jan 2027 · upcoming</div><div class="what"><b>Human-Machine Collaborative Intelligence for Resilient Winter Transportation: A Conversational Multi-Agent Framework</b><span>106th TRB Annual Meeting, Washington, D.C.</span></div></li>
@@ -327,11 +382,11 @@
         <li><div class="when">Nov 2020</div><div class="what"><b>A Safety Assessment of Driver Feedback Signs and Development of Expansion Program</b><span>Invited webinar, ITE Canada (Northern Alberta Section)</span></div></li>
       </ul>
     </details>
-  </section>
-
-  <!-- ================= AWARDS & SERVICE ================= -->
-  <section id="awards">
-    <h2><span class="num">08</span>Awards &amp; Service</h2>
+      </div>
+    </details>
+    <details class="record">
+      <summary>Awards, service &amp; reviewing</summary>
+      <div class="record-body">
     <div class="two-col">
       <div>
         <h3 style="margin-top:0">Selected Honours</h3>
@@ -363,50 +418,12 @@
         <p style="font-size:0.9rem;color:var(--ink-soft);margin:0">Transportation Research Part A · Transportation Research Record · Transportation Research Interdisciplinary Perspectives · Expert Systems with Applications · Scientific Reports · Journal of Advanced Transportation · Journal of Cold Regions Engineering · Canadian Journal of Civil Engineering · Journal of Traffic and Transportation Engineering · IEEE SMC Society · Journal of Industrial Safety</p>
       </div>
     </div>
-  </section>
-
-  <!-- ================= COLLABORATE ================= -->
-  <section id="collaborate">
-    <h2><span class="num">09</span>Work With Me</h2>
-    <p class="section-lede">I work with transportation agencies, industry, and researchers on problems where better evidence can lead to better decisions. Areas where I can contribute:</p>
-    <div class="collab">
-      <div><h3>Safety evaluation &amp; investment analysis</h3><p>Before–after and causal evaluation of countermeasures, network-wide effects, and prioritizing where to deploy them.</p></div>
-      <div><h3>Winter transportation intelligence</h3><p>Road condition monitoring, sensor network planning, and decision support for winter operations.</p></div>
-      <div><h3>Data &amp; AI for transportation decisions</h3><p>Assessing where AI, spatiotemporal analytics, and optimization can add value, and what data they need.</p></div>
-      <div><h3>Research partnerships</h3><p>Sponsored research, joint proposals, student projects, and technology development.</p></div>
-      <div><h3>Speaking &amp; training</h3><p>Invited talks, workshops, and guest lectures on safety evaluation, causal inference, and winter transportation.</p></div>
-    </div>
-    <div class="links"><a class="btn primary" href="mailto:mingjian.wu@mcgill.ca?subject=Collaboration%20inquiry">Get in touch</a></div>
-  </section>
-
-  <!-- ================= BEYOND RESEARCH =================
-       Photos: upload portrait-oriented images to assets/personal/ named
-       bodybuilding-1.jpg, bodybuilding-2.jpg, bodybuilding-3.jpg (missing ones show a placeholder).
-       TODO: replace the bracketed text in the highlights with your federation / title names. -->
-  <section id="beyond">
-    <h2><span class="num">10</span>Beyond Research</h2>
-    <div class="beyond">
-      <div class="beyond-text">
-        <h3>Professional Bodybuilder</h3>
-        <p>Outside the lab, I have trained as a bodybuilder for almost 13 years, competing on stage and earning championship titles and a professional card.</p>
-        <p>Bodybuilding and research have more in common than people expect: long-term goals, disciplined daily routines, careful measurement, and adjusting the plan based on evidence. Both reward consistency more than shortcuts.</p>
-        <ul class="bb-stats">
-          <li><b>13</b><span>years of training</span></li>
-          <li><b>Pro</b><span>card holder</span></li>
-          <li><b>Champion</b><span>competitive titles</span></li>
-        </ul>
       </div>
-      <div class="bb-photos">
-        <figure class="bb-photo"><img src="assets/personal/bodybuilding-1.jpg" alt="Mingjian Wu on stage" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()"></figure>
-        <figure class="bb-photo"><img src="assets/personal/bodybuilding-2.jpg" alt="Mingjian Wu bodybuilding competition" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()"></figure>
-        <figure class="bb-photo"><img src="assets/personal/bodybuilding-3.jpg" alt="Mingjian Wu training" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()"></figure>
-      </div>
-    </div>
+    </details>
   </section>
 
-  <!-- ================= EDUCATION & CONTACT ================= -->
   <section id="contact">
-    <h2><span class="num">11</span>Experience, Education &amp; Contact</h2>
+    <h2><span class="num">09</span>Experience, Education &amp; Contact</h2>
     <ul class="timeline" style="margin-bottom:32px">
       <li><div class="when">Apr 2025 – Present</div><div class="what"><b>Postdoctoral Researcher</b><span>Department of Civil Engineering, McGill University, Montréal</span></div></li>
       <li><div class="when">Jan 2025 – Present</div><div class="what"><b>Research Associate</b><span>Department of Civil &amp; Environmental Engineering, University of Alberta, Edmonton (full-time Jan–Mar 2025; part-time since)</span></div></li>
