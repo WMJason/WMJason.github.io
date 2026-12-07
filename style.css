@@ -199,11 +199,20 @@ summary { cursor: pointer; color: var(--accent); font-weight: 500; font-size: 0.
 .beyond { display: grid; grid-template-columns: 5fr 7fr; gap: 36px; align-items: start; }
 .beyond-text h3 { margin: 0 0 12px; font-size: 1.3rem; }
 .beyond-text p { color: var(--ink-soft); margin: 0 0 14px; }
-.bb-stats { list-style: none; padding: 0; margin: 22px 0 0; display: flex; gap: 0; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; background: var(--card); }
-.bb-stats li { flex: 1; padding: 14px 16px; border-left: 1px solid var(--line); }
+.bb-stats {
+  list-style: none; padding: 0; margin: 22px 0 0; display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(max-content, 1.25fr);
+  border: 1px solid var(--line); border-radius: 6px; background: var(--card);
+}
+.bb-stats li {
+  min-width: 0; padding: 14px clamp(8px, 2.6vw, 16px); border-left: 1px solid var(--line);
+}
 .bb-stats li:first-child { border-left: 0; }
-.bb-stats b { display: block; font-family: var(--serif); font-size: 1.5rem; color: var(--accent); line-height: 1.15; }
-.bb-stats span { font-size: .78rem; color: var(--muted); }
+.bb-stats b {
+  display: block; font-family: var(--serif); font-size: clamp(1.05rem, 2.9vw, 1.5rem);
+  color: var(--accent); line-height: 1.15; white-space: nowrap; overflow-wrap: normal;
+}
+.bb-stats span { display: block; font-size: .78rem; color: var(--muted); }
 .bb-photos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
 .bb-photo { margin: 0; aspect-ratio: 4 / 5; border-radius: 6px; overflow: hidden; background: #eef0f2; }
 .bb-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; transition: transform .4s; }
@@ -212,9 +221,6 @@ summary { cursor: pointer; color: var(--accent); font-weight: 500; font-size: 0.
 
 
 .innovation-method { grid-column: 1 / -1; }
-.bb-stats li { min-width: 0; overflow-wrap: anywhere; }
-.bb-stats b { font-size: clamp(1.05rem, 2.9vw, 1.5rem); }
-
 /* ---------- Footer ---------- */
 footer { border-top: 1px solid var(--line); padding: 32px 24px; text-align: center; font-size: 0.85rem; color: var(--muted); }
 
@@ -254,14 +260,5 @@ footer { border-top: 1px solid var(--line); padding: 32px 24px; text-align: cent
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .work, .bb-photo img { transition: none; }
-
-.bb-stats li {
-  min-width: min-content;
-  padding-inline: clamp(8px, 2.6vw, 16px);
-}
-
-.bb-stats b {
-  white-space: nowrap;
-}
   .work:hover, .bb-photo:hover img { transform: none; }
 }
