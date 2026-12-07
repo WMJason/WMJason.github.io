@@ -254,5 +254,14 @@ footer { border-top: 1px solid var(--line); padding: 32px 24px; text-align: cent
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .work, .bb-photo img { transition: none; }
+
+.bb-stats li {
+  min-width: min-content;
+  padding-inline: clamp(8px, 2.6vw, 16px);
+}
+
+.bb-stats b {
+  white-space: nowrap;
+}
   .work:hover, .bb-photo:hover img { transform: none; }
 }
